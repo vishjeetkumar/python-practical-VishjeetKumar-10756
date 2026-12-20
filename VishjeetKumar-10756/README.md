@@ -1,7 +1,7 @@
 # Python Practical Assignment
 
-**Name:** Udit Narayan Mohanty  
-**Roll Number:** RU-25-11547
+**Name:** vishjeet kumar
+**Roll Number:** RU-25-10756
 
 ## Questions attempted
 
