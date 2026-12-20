@@ -1,0 +1,13 @@
+LOG ANALYSIS REPORT
+Lines: 24
+Words: 128
+Characters: 1040
+INFO: 8
+WARNING: 8
+ERROR: 8
+Top 5 frequent words:
+2026-12-17: 24
+INFO: 8
+Server: 8
+running: 8
+WARNING: 8

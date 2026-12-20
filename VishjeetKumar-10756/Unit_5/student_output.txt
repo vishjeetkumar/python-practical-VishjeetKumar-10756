@@ -1,0 +1,29 @@
+   Student  Python  Math  English  DSA  AI  Total  Percentage Grade
+ Student 1      90    87       95   94  94    460        92.0     A
+ Student 2      88    87       86   97  85    443        88.6     B
+ Student 3      77    79       83   84  93    416        83.2     B
+ Student 4      74    80       87   81  88    410        82.0     B
+ Student 5      80    72       77   85  82    396        79.2     B
+ Student 6      78    74       76   80  73    381        76.2     B
+ Student 7      70    80       71   79  79    379        75.8     B
+ Student 8      74    67       80   69  78    368        73.6     C
+ Student 9      66    73       75   70  66    350        70.0     C
+Student 10      63    69       71   64  69    336        67.2     C
+Student 11      63    72       68   74  71    348        69.6     C
+Student 12      63    69       69   64  66    331        66.2     C
+Student 13      58    61       63   61  70    313        62.6     C
+Student 14      66    62       61   64  55    308        61.6     C
+Student 15      59    53       62   64  60    298        59.6     D
+Student 16      49    53       57   53  62    274        54.8     D
+Student 17      54    56       46   50  46    252        50.4     D
+Student 18      44    45       50   49  48    236        47.2     D
+Student 19      34    31       43   42  29    179        35.8     F
+Student 20      23    25       26   27  35    136        27.2     F
+Student 21      82    92       92   94  96    456        91.2     A
+Subject averages:
+ Python     64.523810
+Math       66.047619
+English    68.476190
+DSA        68.809524
+AI         68.809524
+dtype: float64
